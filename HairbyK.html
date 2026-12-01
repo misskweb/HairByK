@@ -1,0 +1,398 @@
+
+<!DOCTYPE html>
+
+<html>
+
+<head>
+    <title>HairByK</title>
+    <meta charset="UTF-8">
+
+    <style>
+        body {
+            background-color: black;
+            color: white;
+        }
+
+        .product-name {
+            letter-spacing: 2px;
+            text-align: center;
+            margin-top: 20px;
+            margin-bottom: 10px;
+        }
+
+        .product-image {
+            width: 250px;
+            height: 300px;
+            object-fit: cover;
+            border-radius: 15px;
+        }
+
+        /* Slide-in animation */
+
+        @keyframes slideInFromLeft {
+            0% {
+                opacity: 0;
+                transform: translateX(-150px);
+            }
+
+            100% {
+                opacity: 1;
+                transform: translateX(0);
+            }
+        }
+
+        /* Animation for the top three pictures only */
+
+        .intro-image {
+            opacity: 0;
+            animation: slideInFromLeft 1s ease-out forwards;
+        }
+
+        .intro-image:nth-child(1) {
+            animation-delay: 0.2s;
+        }
+
+        .intro-image:nth-child(2) {
+            animation-delay: 0.5s;
+        }
+
+        .intro-image:nth-child(3) {
+            animation-delay: 0.8s;
+        }
+
+        .order-form {
+            padding: 30px;
+            border: 1px solid white;
+            border-radius: 10px;
+            width: 60%;
+            margin: auto;
+        }
+
+        .order-form input,
+        .order-form select,
+        .order-form textarea {
+            padding: 10px;
+            border-radius: 5px;
+            border: 1px solid white;
+        }
+
+        .order-form button {
+            background-color: white;
+            color: black;
+            padding: 12px 25px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .order-form button:hover {
+            background-color: lightpink;
+            color: white;
+        }
+
+        #thank-you {
+            display: none;
+            text-align: center;
+            margin-top: 80px;
+        }
+
+        .thank-you-image {
+            width: 350px;
+            height: 300px;
+            object-fit: cover;
+            border-radius: 15px;
+        }
+
+        /* Fade-in animation */
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+            }
+
+            to {
+                opacity: 1;
+            }
+        }
+
+        /* Main brand heading */
+
+        .brand-heading {
+            animation: fadeIn 2s ease-in forwards;
+        }
+
+        /* Introductory heading */
+
+        .intro-heading {
+            opacity: 0;
+            animation: fadeIn 2s ease-in forwards;
+            animation-delay: 1.2s;
+        }
+
+        /* Welcome paragraph */
+
+        .intro-text {
+            opacity: 0;
+            animation: fadeIn 2s ease-in forwards;
+            animation-delay: 1.8s;
+        }
+
+        /* Collection fade-in from bottom */
+
+        .reveal {
+            opacity: 0;
+            transform: translateY(40px);
+            animation: collectionReveal 1.2s ease forwards;
+            animation-delay: 2.8s;
+        }
+
+        @keyframes collectionReveal {
+            from {
+                opacity: 0;
+                transform: translateY(40px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        /* Thank-you heading animation */
+
+        @keyframes thankYouHeading {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        #thank-you h1 {
+            opacity: 0;
+            animation: thankYouHeading 1.2s ease forwards;
+        }
+
+        /* Thank-you picture animation */
+
+        @keyframes pictureZoom {
+            from {
+                opacity: 0;
+                transform: scale(0.8);
+            }
+
+            to {
+                opacity: 1;
+                transform: scale(1);
+            }
+        }
+
+        .thank-you-image {
+            opacity: 0;
+            animation: pictureZoom 1.5s ease forwards;
+            animation-delay: 0.8s;
+        }
+
+        /* Appreciation heading animation */
+
+        #thank-you h3 {
+            opacity: 0;
+            animation: fadeIn 1.5s ease forwards;
+            animation-delay: 1.8s;
+        }
+
+        /* Final thank-you message */
+
+        #thank-you p {
+            opacity: 0;
+            animation: fadeIn 1.5s ease forwards;
+            animation-delay: 2.4s;
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <div id="website-content">
+
+        <h1 class="brand-heading" style="text-align: center;">HairByK</h1>
+
+        <hr style="width: 55%; border: 2px solid white; margin: auto; margin-bottom: 40px;">
+
+        <div style="text-align: center;">
+
+            <img src="picture5.jpg" class="product-image intro-image">
+
+            <img src="picture1.jpg" class="product-image intro-image">
+
+            <img src="picture6.jpg" class="product-image intro-image">
+
+        </div>
+
+        <hr style="width: 55%; border: 2px solid white; margin: auto; margin-top: 40px;">
+
+        <h2 class="intro-heading" style="text-align: center;">Luxury Hair. Unmatched Confidence.</h2>
+
+        <p class="intro-text" style="text-align: center; max-width: 800px; margin: 20px auto; line-height: 1.8;">
+
+            Welcome to HairByK, where luxury meets beauty and confidence.
+
+            We specialise in premium-quality 100% human hair wigs,
+            carefully selected to give you a natural look, effortless
+            style and lasting confidence. Whether you prefer soft waves,
+            sleek straight hair or beautiful blonde styles, our collection
+            offers something to complement your individual beauty.
+
+            At HairByK, we believe that great hair is more than just a look —
+            it's a statement. Discover your perfect style and experience
+            the beauty of luxury hair.
+
+        </p>
+
+        <hr style="width: 55%; border: 2px solid white; margin: auto; margin-bottom: 40px;">
+
+        <!-- Collection heading -->
+
+        <h2 class="reveal" style="text-align: center;">OUR COLLECTION</h2>
+
+        <div style="display: flex; justify-content: center; gap: 40px; text-align: center;">
+
+            <!-- Product 1 -->
+
+            <div class="reveal">
+
+                <img src="picture3.jpg" class="product-image">
+
+                <h3 class="product-name">Body Wave Wig</h3>
+                <p>100% Human Hair</p>
+                <p>Length: 18 inches</p>
+                <p>Price: R2 500</p>
+
+            </div>
+
+            <!-- Product 2 -->
+
+            <div class="reveal">
+
+                <img src="picture4.jpg" class="product-image">
+
+                <h3 class="product-name">Straight Wig</h3>
+                <p>100% Human Hair</p>
+                <p>Length: 30 inches</p>
+                <p>Price: R5 500</p>
+
+            </div>
+
+            <!-- Product 3 -->
+
+            <div class="reveal">
+
+                <img src="picture2.jpg" class="product-image">
+
+                <h3 class="product-name">Blonde Wig</h3>
+                <p>100% Human Hair</p>
+                <p>Length: 24 inches</p>
+                <p>Price: R3 600</p>
+
+            </div>
+
+        </div>
+
+        <hr style="width: 55%; border: 2px solid white; margin: auto; margin-top: 40px;">
+
+        <div id="order-section">
+
+            <h2 style="text-align: center;">PLACE AN ORDER</h2>
+
+            <p style="text-align: center;">
+                Complete the form below to place your order with HairByK.
+            </p>
+
+            <form class="order-form" style="text-align: center;">
+
+                <label>Full Name:</label>
+                <input type="text" name="fullname" required>
+
+                <label>Email Address:</label>
+                <input type="email" name="email" required>
+
+                <br><br>
+
+                <label>Select your wig:</label>
+
+                <select name="wig">
+                    <option>Body Wave Wig</option>
+                    <option>Straight Wig</option>
+                    <option>Blonde Wig</option>
+                </select>
+
+                <label>Quantity:</label>
+                <input type="number" name="quantity" min="1" value="1" required>
+
+                <br><br>
+
+                <label>Delivery Address:</label>
+                <textarea name="address" required></textarea>
+
+                <br><br>
+
+                <label>Payment Method:</label>
+
+                <select name="payment">
+                    <option>Bank Transfer</option>
+                    <option>Card Payment</option>
+                    <option>Cash on Collection</option>
+                </select>
+
+                <br><br>
+
+                <button type="submit">Place Order</button>
+
+            </form>
+
+        </div>
+
+    </div>
+
+    <!-- Thank You Section -->
+
+    <div id="thank-you">
+
+        <h1>THANK YOU FOR YOUR ORDER!</h1>
+
+        <img src="picture7.jpg" class="thank-you-image">
+
+        <h3>We appreciate your support!</h3>
+
+        <p>Thank you for choosing HairByK. We hope you enjoy your new look!</p>
+
+    </div>
+
+    <script>
+
+        // Order form
+
+        const form = document.querySelector(".order-form");
+
+        form.addEventListener("submit", function(event) {
+
+            event.preventDefault();
+
+            document.querySelector("#website-content").style.display = "none";
+
+            document.querySelector("#thank-you").style.display = "block";
+
+        });
+
+    </script>
+
+</body>
+
+</html>
